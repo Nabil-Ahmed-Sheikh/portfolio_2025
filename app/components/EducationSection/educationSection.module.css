@@ -1,0 +1,74 @@
+
+.educationSection {
+  padding: 0 2rem;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-bottom: #eaeaea solid 1px;
+}
+
+.educationContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.educationGifContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 2rem;
+}
+
+.educationGif {
+  width: 15rem;
+  height: 15rem;
+  margin-left: 2rem;
+}
+
+.educationSection h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #000;
+}
+
+.educationItem {
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  display: flex;
+}
+
+.educationItem img {
+  width: 90px;
+  height: 100%;
+  margin-right: 1rem;
+}
+
+.educationItem h4 {
+  color: #000;
+}
+
+.educationItem p {
+  color: #555;
+  margin: 0.5rem 0;
+}
+
+
+@media (max-width: 768px) {
+  .educationSection {
+    height: auto;
+    padding: 1rem 1rem;
+  }
+
+
+  .educationContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .educationGif {
+    margin: 2rem 0;
+  }
+  
+}

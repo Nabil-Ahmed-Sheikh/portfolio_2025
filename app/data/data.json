@@ -1,0 +1,108 @@
+{
+    "name": "Nabil Ahmed",
+    "title": "Full Stack Developer",
+    "aboutMeDescription1": "An Electrical & Computer Engineering Graduate from the University of Calgary. My professional journey spans over years, focusing on the intersection of software systems, robust cloud infrastructure, and real-time monitoring solutions.",
+    "aboutMeDescription2": "My expertise is grounded in embedded systems, machine learning applications, and comprehensive power systems analysis. I am passionate about developing innovative solutions that leverage technology to solve complex engineering challenges, and I am actively seeking EIT/entry-level engineering roles in Canada.",
+    "education": [
+        {
+            "degree": "M.Eng in Electrical and Computer Engineering",
+            "institution": "University of Calgary",
+            "month": "April",
+            "year": 2025,
+            "city": "Calgary",
+            "province": "Alberta",
+            "country": "Canada"
+        },
+        {
+            "degree": "Bachelor of Science in Computer Science and Engineering",
+            "institution": "North South University",
+            "month": "August",
+            "year": 2019,
+            "city": "Dhaka",
+            "country": "Bangladesh"
+        }
+    ],
+    "experience": [
+        {
+            "role": "Intern Data Visualizer",
+            "company": "FlexConnect",
+            "start_date": "June 2024",
+            "end_date": "Present 2024",
+            "city": "Calgary",
+            "province": "AB",
+            "country": "Canada",
+            "description": ["Assisted in the design and testing of embedded systems for IoT applications, focusing on real-time data processing."]
+        },
+        {
+            "role": "Cloud Engineer I",
+            "company": "Sidetrek",
+            "start_date": "June 2024",
+            "end_date": "August 2024",
+            "city": "Vancouver",
+            "province": "BC",
+            "country": "Canada",
+            "description": ["Developed and maintained web applications using React and Node.js, improving user experience and performance."]
+        },
+        {
+            "role": "Software Engineer II",
+            "company": "Sidetrek",
+            "start_date": "July 2022",
+            "end_date": "July 2023",
+            "city": "Vancouver",
+            "province": "BC",
+            "country": "Canada",
+            "description": ["Assisted in the design and testing of embedded systems for IoT applications, focusing on real-time data processing."]
+        },
+        {
+            "role": "Software Engineer",
+            "company": "Inevex Solutions",
+            "start_date": "September 2021",
+            "end_date": "June 2022",
+            "city": "Toronto",
+            "province": "ON",
+            "country": "Canada",
+            "description": ["Assisted in the design and testing of embedded systems for IoT applications, focusing on real-time data processing."]
+        },
+        {
+            "role": "Software Developer",
+            "company": "SoftRithm IT Ltd.",
+            "start_date": "March 2020",
+            "end_date": "August 2021",
+            "city": "Dhaka",
+            "country": "Bangladesh",
+            "description": ["Assisted in the design and testing of embedded systems for IoT applications, focusing on real-time data processing."]
+        },
+        {
+            "role": "Trainee Programmer",
+            "company": "SoftRithm IT Ltd.",
+            "start_date": "November 2019",
+            "end_date": "February 2020",
+            "city": "Dhaka",
+            "country": "Bangladesh",
+            "description": ["Assisted in the design and testing of embedded systems for IoT applications, focusing on real-time data processing."]
+        }
+    ],
+    "skills": [
+        {
+            "name": "Programming and Scripting",
+            "details": ["Python", "JavaScript", "Go", "TypeScript", "Shell Scripting"]
+        },
+        {
+            "name": "Web Development",
+            "details": ["React", "Node.js", "HTML", "CSS"]
+        },
+        {
+            "name": "Embedded Systems",
+            "details": ["Arduino", "Raspberry Pi", "RTOS"]
+        },
+        {
+            "name": "Cloud Computing",
+            "details": ["AWS", "Azure", "Google Cloud"]
+        },
+        {
+            "name": "Machine Learning",
+            "details": ["TensorFlow", "PyTorch", "Scikit-learn"]
+        }
+    ]
+
+}

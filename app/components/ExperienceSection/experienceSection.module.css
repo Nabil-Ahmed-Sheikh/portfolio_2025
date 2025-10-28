@@ -1,0 +1,44 @@
+
+.experienceSection {
+  padding: 0 2rem;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-bottom: #eaeaea solid 1px;
+}
+
+.experienceSection h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #000;
+}
+
+.experienceItem {
+  margin-bottom: 1rem;
+  padding: 0.1rem;
+}
+
+.experienceItemDescription {
+  color: #555;
+  margin-left: 1.5rem;
+  list-style-type: disc;
+}
+
+.experienceItem h4 {
+  color: #000;
+}
+
+.experienceItem p {
+  color: #555;
+  margin: 0.5rem 0;
+}
+
+@media (max-width: 768px) {
+  .experienceSection {
+    height: auto;
+    padding: 1rem 1rem;
+  }
+
+  
+}

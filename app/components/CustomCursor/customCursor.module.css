@@ -1,0 +1,41 @@
+/* customCursor.module.css */
+.cursor {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  background-color: #353535;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  transition: transform 0.2s ease-out, width 0.2s ease-out, height 0.2s ease-out, background-color 0.2s ease-out; /* Add more properties to transition */
+  z-index: 9999;
+}
+
+.cursorHovered {
+  width: 30px; /* Example: make it larger */
+  height: 30px; /* Example: make it larger */
+  background-color: rgb(255, 77, 0, 0.8); /* Example: change color to blue */
+}
+
+.cursorTransparent {
+  background-color: rgba(0, 0, 0, 0.2); /* Example: make it semi-transparent */
+  width: 20px; /* Example: change size */
+  height: 20px; /* Example: change size */
+  backdrop-filter: blur(2px); /* Example: add a blur effect */
+
+}
+
+.cursorClick {
+  transform: translate(-50%, -50%) scale(0.8); /* Example: scale down on click */
+  background-color: #ff4d00; /* Example: change color on click */
+}
+
+.cursorHidden {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .cursor {
+    display: none; /* Hide custom cursor on mobile devices */
+  }
+}

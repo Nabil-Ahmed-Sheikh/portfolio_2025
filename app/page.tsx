@@ -1,95 +1,124 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+'use client';
+import AboutSection from "./components/AboutSection/AboutSection";
+import HeroSection from "./components/HeroSection/HeroSection";
+import EducationSection from "./components/EducationSection/EducationSection";
+import ExperienceSection from "./components/ExperienceSection/ExperienceSection";
+import SkillSection from "./components/SkillSection/SkillSection";
+import VerticalButton from "./components/VerticalButton/VerticalButton";
+import { useRouter } from "next/navigation";
+
+
+
+
 
 export default function Home() {
-  return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol>
-          <li>
-            Get started by editing <code>app/page.tsx</code>.
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
 
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.secondary}
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className={styles.footer}>
-        <a
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+  const router = useRouter();
+
+  const handleProjectsClick = () => {
+    router.push("/projects");
+  };
+
+  const handleContactClick = () => {
+    router.push("/contact");
+  }
+
+
+  return (
+    <>
+      <VerticalButton name="Contact Me" onClick={handleContactClick} />
+      <VerticalButton name="Projects" onClick={handleProjectsClick} top="40%" />
+      <VerticalButton name="Blogs" onClick={() => window.open("https://medium.com/@nabil.ahmednsu")} top="55%" />
+      <HeroSection />
+      <AboutSection />
+      <EducationSection />
+      <ExperienceSection />
+      <SkillSection />
+      
+    </>
   );
 }
+// 'use client';
+// import AboutSection from "./components/AboutSection/AboutSection";
+// import HeroSection from "./components/HeroSection/HeroSection";
+// import EducationSection from "./components/EducationSection/EducationSection";
+// import ExperienceSection from "./components/ExperienceSection/ExperienceSection";
+// import SkillSection from "./components/SkillSection/SkillSection";
+// import { motion } from "motion/react";
+
+// export default function Home() {
+//   return (
+//     <>
+//       <style>{`
+//         .no-scrollbar {
+//           -ms-overflow-style: none; /* IE and Edge */
+//           scrollbar-width: none; /* Firefox */
+//         }
+//         .no-scrollbar::-webkit-scrollbar {
+//           display: none; /* Chrome, Safari, Opera */
+//         }
+//       `}</style>
+
+//       {/* outer container is scrollable and uses CSS scroll snap so each child "jumps" into place */}
+//       <motion.div
+//         className="no-scrollbar"
+//         style={{
+//           height: "90vh",
+//           overflowY: "auto",
+//           scrollSnapType: "y mandatory",
+//           WebkitOverflowScrolling: "touch",
+//         }}
+//       >
+//         <motion.section
+//           style={{ height: "90vh", scrollSnapAlign: "start" }}
+//           initial={{ opacity: 0, y: 20 }}
+//           whileInView={{ opacity: 1, y: 0 }}
+//           viewport={{ once: true }}
+//           transition={{ duration: 0.6 }}
+//         >
+//           <HeroSection />
+//         </motion.section>
+
+//         <motion.section
+//           style={{ height: "90vh", scrollSnapAlign: "start" }}
+//           initial={{ opacity: 0, y: 20 }}
+//           whileInView={{ opacity: 1, y: 0 }}
+//           viewport={{ once: true }}
+//           transition={{ duration: 0.6 }}
+//         >
+//           <AboutSection />
+//         </motion.section>
+
+//         <motion.section
+//           style={{ height: "90vh", scrollSnapAlign: "start" }}
+//           initial={{ opacity: 0, y: 20 }}
+//           whileInView={{ opacity: 1, y: 0 }}
+//           viewport={{ once: true }}
+//           transition={{ duration: 0.6 }}
+//         >
+//           <EducationSection />
+//         </motion.section>
+
+//         <motion.section
+//           style={{ height: "90vh", scrollSnapAlign: "start" }}
+//           initial={{ opacity: 0, y: 20 }}
+//           whileInView={{ opacity: 1, y: 0 }}
+//           viewport={{ once: true }}
+//           transition={{ duration: 0.6 }}
+//         >
+//           <ExperienceSection />
+//         </motion.section>
+
+//         <motion.section
+//           style={{ height: "90vh", scrollSnapAlign: "start" }}
+//           initial={{ opacity: 0, y: 20 }}
+//           whileInView={{ opacity: 1, y: 0 }}
+//           viewport={{ once: true }}
+//           transition={{ duration: 0.6 }}
+//         >
+//           <SkillSection />
+//         </motion.section>
+//       </motion.div>
+//     </>
+//   );
+// }
