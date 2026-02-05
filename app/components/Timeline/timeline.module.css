@@ -1,0 +1,122 @@
+.timeline {
+    position: relative;
+    padding-left: 1rem;
+    }
+
+.timelineItem {
+    position: relative;
+}
+
+
+
+.timelineContent {
+    margin-left: 1rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+.timelineDate {
+    font-weight: bold;
+    color: #fff;
+    margin: auto;
+    width: 18rem;
+    background-color: rgb(255, 77, 0);
+    padding: .5rem .2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.timelineDate:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+.timelineDot {
+    position: relative;
+    width: .2rem;
+    height: .2rem;
+    border-radius: 50%;
+    background-color: #ff4d00;
+    margin: auto 2rem;
+    padding: .2rem;
+}
+
+.timelineDot::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translateX(-50%);
+    width: 1px;
+    height: calc(100% + 5rem); /* extend downward from the dot's middle */
+    background-color: #ff4d00;
+}
+
+.timelineDotLast {
+    position: relative;
+    width: .2rem;
+    height: .2rem;
+    border-radius: 50%;
+    background-color: #ff4d00;
+    margin: auto 2rem;
+    padding: .2rem;
+}
+
+.timelineDetails {
+    flex: 1;
+    padding-left: .5rem;
+    background-color: rgba(255, 77, 0, 0.1);
+    border: #e1e1e1 .5px solid;
+    margin: 2px;
+    padding: 0.5rem;
+    height: 5rem;
+}
+
+.timelineDetails:hover {
+    background-color: rgba(255, 77, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.timelineCompany {
+    font-weight: bold;
+    color: #000;
+}
+
+
+
+.timelineRole {
+    color: #000000;
+}
+
+.timelineLocation {
+    font-style: italic;
+    color: #545454;
+}
+
+
+.timelineDescription {
+    font-size: smaller;
+}
+
+.timelineDescriptionItem {
+    margin-left: 1rem;
+    font-size: small;
+    color: #202020;
+    list-style-type: none;
+}
+
+
+@media (max-width: 768px) {
+    .timeline {
+        padding-left: 0.5rem;
+    }
+    .timelineItem {
+        padding-left: 1rem;
+    }
+
+    .timelineDot::after {
+        height: calc(100% + 10rem); /* adjust for smaller screens */
+    }
+}

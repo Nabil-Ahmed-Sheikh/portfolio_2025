@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import Header from "./components/Header/Header";
-// import Footer from "./components/Footer/Footer";
+import Footer from "./components/Footer/Footer";
 import CustomCursor from "./components/CustomCursor/CustomCursor";
 
 // const geistSans = Geist({
@@ -41,7 +41,7 @@ export default function RootLayout({
         <main className="main">
           <div className="container">{children}</div>
         </main>
-        {/* <Footer /> */}
+        <Footer />
       </body>
     </html>
   );

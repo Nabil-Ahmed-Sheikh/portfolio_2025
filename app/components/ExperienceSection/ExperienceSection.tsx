@@ -1,13 +1,16 @@
 import React from 'react'
 import styles from './experienceSection.module.css'
 import data from '../../data/data.json'
+import Timeline, { Experience } from '../Timeline/Timeline'
 
 const ExperienceSection = () => {
+    const experiences: Experience[] = data.experience;
   return (
     <div className={styles.experienceSection}>
             <h3>experience.</h3>
             <div className={styles.experienceContainer}>
-                {data.experience.map((exp, index) => (
+            <Timeline experiences={experiences} />
+                {/* {data.experience.map((exp, index) => (
                     <div key={index} className={styles.experienceItem}>
                         
                         <h4>{exp.company}</h4>
@@ -18,7 +21,7 @@ const ExperienceSection = () => {
                             ))}
                         </ul>
                     </div>
-                ))}
+                ))} */}
             </div>
             
         </div>

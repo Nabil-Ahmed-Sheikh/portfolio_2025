@@ -69,6 +69,7 @@
             "start_date": "March 2020",
             "end_date": "August 2021",
             "city": "Dhaka",
+            "province": "",
             "country": "Bangladesh",
             "description": ["Assisted in the design and testing of embedded systems for IoT applications, focusing on real-time data processing."]
         },
@@ -78,6 +79,7 @@
             "start_date": "November 2019",
             "end_date": "February 2020",
             "city": "Dhaka",
+            "province": "",
             "country": "Bangladesh",
             "description": ["Assisted in the design and testing of embedded systems for IoT applications, focusing on real-time data processing."]
         }
@@ -101,7 +103,7 @@
         },
         {
             "name": "Machine Learning",
-            "details": ["TensorFlow", "PyTorch", "Scikit-learn"]
+            "details": ["TensorFlow", "PyTorch", "Scikit-learn", "Keras", "OpenCV", "Pandas"]
         }
     ]
 

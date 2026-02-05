@@ -8,10 +8,13 @@ const SkillSection = () => {
             <div className={styles.skillCategories}>
             {data.skills.map((skill, index) => (
                 <div key={index} className={styles.skillItem}>
-                    <h4>{skill.name}</h4>
-                    {skill.details.map((detail, detailIndex) => (
-                        <p key={detailIndex}>{detail}</p>
-                    ))}
+                    <h4 className={styles.skillTitle}>{skill.name}</h4>
+                    <div>
+                        {skill.details.map((detail, detailIndex) => (
+                            <p key={detailIndex}>{detail}</p>
+                        ))}
+                    </div>
+                    
                 </div>
             ))}
             </div>

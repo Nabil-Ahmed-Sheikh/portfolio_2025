@@ -3,15 +3,43 @@
     flex-direction: column;
     gap: 15px;
     width: 100%;
-    }
+    max-width: 40rem;
+    justify-content: center;
+    margin: 0 auto;
+    height: 85vh;
+}
+
+.formContainer h2 {
+    text-align: center;
+    color: #222222;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.formContainer form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.label {
+    font-size: 1rem;
+    color: #222222;
+    margin-bottom: 0.5rem;
+}
 
 .inputField {
     padding: 10px;
     font-size: 1rem;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+    border: 1px solid #616161;
     width: 100%;
     box-sizing: border-box;
+}
+
+.inputField:focus {
+    outline: none;
+    border-color: #e03e00;
+    box-shadow: 0 0 5px rgba(224, 62, 0, 0.5);
 }
 
 .submitButton {
@@ -23,4 +51,11 @@
     font-size: large;
     font-weight: 700;
     margin-top: 1rem;
+}
+
+.submitButton:hover {
+    background-color: #e03e00;
+    color: #fff;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    cursor: none;
 }
