@@ -1,0 +1,28 @@
+{
+    "projects": [
+        {
+            "id": 1,
+            "title": "Project One",
+            "description": "This is the first project.",
+            "image": "https://s3-ap-south-1.amazonaws.com/static.awfis.com/wp-content/uploads/2017/07/07184649/ProjectManagement.jpg",
+            "link": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+            "technologies": ["React", "Node.js", "MongoDB"]
+        },
+        {
+            "id": 2,
+            "title": "Project Two",
+            "description": "This is the second project.",
+            "image": "https://s3-ap-south-1.amazonaws.com/static.awfis.com/wp-content/uploads/2017/07/07184649/ProjectManagement.jpg",
+            "link": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+            "technologies": ["Next.js", "TypeScript", "GraphQL"]
+        },
+        {
+            "id": 3,
+            "title": "Project Three",
+            "description": "This is the third project.",
+            "image": "https://s3-ap-south-1.amazonaws.com/static.awfis.com/wp-content/uploads/2017/07/07184649/ProjectManagement.jpg",
+            "link": "",
+            "technologies": ["Python", "Django", "PostgreSQL"]
+        }
+    ]
+}

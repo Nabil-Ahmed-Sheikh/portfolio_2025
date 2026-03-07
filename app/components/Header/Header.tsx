@@ -5,6 +5,8 @@ import {SquareChevronDown, SquareChevronUp} from 'lucide-react'
 import HeaderMenu from '../HeaderMenu/HeaderMenu'
 import Image from 'next/image'
 import logo from '../../../public/initial.svg'
+import { useRouter } from "next/navigation";
+
 
 const Header = () => {
 
@@ -14,11 +16,15 @@ const Header = () => {
     setIsOpen(!isOpen)
   }
 
-  
+  const router = useRouter();
+
+  const handleHomeClick = () => {
+    router.push("/");
+  };
 
   return (
     <div className={styles.header} >
-      <Image className={styles.logo} width={40} height={40} src={logo} alt="Logo" />
+      <Image onClick={handleHomeClick} className={styles.logo} width={40} height={40} src={logo} alt="Logo" />
       {/* <p className={styles.heading}>NABIL</p> */}
       <button className={styles.dropdownBtn}>
         { isOpen ? 
