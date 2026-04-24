@@ -1,13 +1,13 @@
 .alertContainer {
     position: fixed;
-    top: 2rem;
-    right: 2rem;
-    background-color: #323232;
-    color: #fff;
-    padding: 15px 25px;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    top: var(--spacing-lg);
+    right: var(--spacing-lg);
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-white);
+    padding: 0.9375rem 1.5625rem;
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-md);
     z-index: 1000;
-    font-size: 16px;
+    font-size: var(--font-size-base);
     opacity: 0.9;
 }

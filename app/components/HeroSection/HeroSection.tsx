@@ -67,14 +67,33 @@ const HeroSection = () => {
                 duration: 0.4,
                 scale: { type: "spring", visualDuration: 0.4, bounce: 0.5 },
             }}  >
-          <Image
-            src={clickedPhoto ? nabil_image2 : nabil_image}
-            alt="Nabil Ahmed"
-            width={300}
-            // height={200}
-            className={styles.profileImage}
-            onClick={handlePhotoClick}
-          />
+          <div className={styles.profileImageWrapper}>
+            <Image
+              src={clickedPhoto ? nabil_image2 : nabil_image}
+              alt="Nabil Ahmed"
+              width={300}
+              className={styles.profileImage}
+              onClick={handlePhotoClick}
+            />
+            <svg
+              className={styles.circularText}
+              viewBox="0 0 300 300"
+              aria-hidden="true"
+            >
+              <defs>
+                <path
+                  id="textCircle"
+                  d="M 150,150 m -130,0 a 130,130 0 1,1 260,0 a 130,130 0 1,1 -260,0"
+                />
+              </defs>
+              <text fill="#ff4d00" fontSize="12" fontWeight="700" letterSpacing="4">
+                <textPath href="#textCircle">
+                  {/* CLICK ME • CLICK ME • CLICK ME • CLICK ME • CLICK ME • CLICK ME • CLICK ME • CLICK ME • */}
+                  CLICK ME
+                </textPath>
+              </text>
+            </svg>
+          </div>
           {/* <Video /> */}
         </motion.div> 
         </div>

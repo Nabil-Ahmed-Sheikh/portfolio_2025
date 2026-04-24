@@ -1,46 +1,43 @@
 .timeline {
     position: relative;
-    padding-left: 1rem;
-    }
+    padding-left: var(--spacing-md);
+}
 
 .timelineItem {
     position: relative;
 }
 
-
-
 .timelineContent {
-    margin-left: 1rem;
+    margin-left: var(--spacing-md);
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-
 }
 
 .timelineDate {
     font-weight: bold;
-    color: #fff;
+    color: var(--color-text-white);
     margin: auto;
     width: 18rem;
-    background-color: rgb(255, 77, 0);
-    padding: .5rem .2rem;
+    background-color: var(--color-primary);
+    padding: 0.5rem 0.2rem;
     display: flex;
     justify-content: center;
 }
 
 .timelineDate:hover {
     transform: scale(1.05);
-    transition: all 0.3s ease;
+    transition: all var(--transition-base);
 }
 
 .timelineDot {
     position: relative;
-    width: .2rem;
-    height: .2rem;
+    width: 0.2rem;
+    height: 0.2rem;
     border-radius: 50%;
-    background-color: #ff4d00;
+    background-color: var(--color-primary);
     margin: auto 2rem;
-    padding: .2rem;
+    padding: 0.2rem;
 }
 
 .timelineDot::after {
@@ -50,73 +47,69 @@
     top: 50%;
     transform: translateX(-50%);
     width: 1px;
-    height: calc(100% + 5rem); /* extend downward from the dot's middle */
-    background-color: #ff4d00;
+    height: calc(100% + 5rem);
+    background-color: var(--color-primary);
 }
 
 .timelineDotLast {
     position: relative;
-    width: .2rem;
-    height: .2rem;
+    width: 0.2rem;
+    height: 0.2rem;
     border-radius: 50%;
-    background-color: #ff4d00;
+    background-color: var(--color-primary);
     margin: auto 2rem;
-    padding: .2rem;
+    padding: 0.2rem;
 }
 
 .timelineDetails {
     flex: 1;
-    padding-left: .5rem;
-    background-color: rgba(255, 77, 0, 0.1);
-    border: #e1e1e1 .5px solid;
+    background-color: var(--color-primary-light);
+    border: 1px solid var(--color-border);
     margin: 2px;
     padding: 0.5rem;
     height: 5rem;
 }
 
 .timelineDetails:hover {
-    background-color: rgba(255, 77, 0, 0.2);
-    transition: all 0.3s ease;
+    background-color: var(--color-primary-medium);
+    transition: all var(--transition-base);
 }
 
 .timelineCompany {
     font-weight: bold;
-    color: #000;
+    color: var(--color-text);
 }
 
-
-
 .timelineRole {
-    color: #000000;
+    color: var(--color-text);
 }
 
 .timelineLocation {
     font-style: italic;
-    color: #545454;
+    color: var(--color-text-muted);
 }
 
-
 .timelineDescription {
-    font-size: smaller;
+    font-size: var(--font-size-sm);
 }
 
 .timelineDescriptionItem {
-    margin-left: 1rem;
-    font-size: small;
-    color: #202020;
+    margin-left: var(--spacing-md);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-subtle);
     list-style-type: none;
 }
 
-
 @media (max-width: 768px) {
     .timeline {
-        padding-left: 0.5rem;
+        padding-left: var(--spacing-sm);
     }
+
     .timelineItem {
-        padding-left: 1rem;
+        padding-left: var(--spacing-md);
     }
 
     .timelineDot::after {
-        height: calc(100% + 10rem); /* adjust for smaller screens */
+        height: calc(100% + 10rem);
     }
 }

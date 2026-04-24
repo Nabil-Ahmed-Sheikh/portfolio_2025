@@ -1,33 +1,27 @@
 "use client"
 import React from 'react'
+import Link from 'next/link'
 import styles from './headerMenu.module.css'
-import { useRouter } from "next/navigation";
 
 interface HeaderMenuProps {
   isOpen: boolean;
+  onClose: () => void;
 }
 
-const HeaderMenu = ( { isOpen } : HeaderMenuProps ) => {
-
-  const router = useRouter();
-  
-    const handleHomeClick = () => {
-      router.push("/");
-    };
-
+const HeaderMenu = ({ isOpen, onClose }: HeaderMenuProps) => {
   return (
     <div className={styles.menu} style={{ display: isOpen ? 'block' : 'none' }}>
-        <ul className={styles.menuList}>
-            <li className={styles.menuItem} onClick={handleHomeClick}>
-                Home
-            </li>
-            <li className={styles.menuItem} onClick={() => router.push("/projects")}>
-                Projects
-            </li>
-            <li className={styles.menuItem} onClick={() => router.push("/contact")}>
-                Contact
-            </li>
-        </ul>
+      <ul className={styles.menuList}>
+        <li className={styles.menuItem} onClick={onClose}>
+          <Link href="/">Home</Link>
+        </li>
+        <li className={styles.menuItem} onClick={onClose}>
+          <Link href="/projects">Projects</Link>
+        </li>
+        <li className={styles.menuItem} onClick={onClose}>
+          <Link href="/contact">Contact</Link>
+        </li>
+      </ul>
     </div>
   )
 }

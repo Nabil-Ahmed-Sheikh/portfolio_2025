@@ -2,14 +2,14 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #ff4d00;
-    color: #000000;
-    height: 10vh;
-    padding: 0rem 4rem;
+    background-color: var(--color-primary);
+    color: var(--color-text);
+    height: var(--header-height);
+    padding: 0 4rem;
 }
 
 .heading {
-    font-size: 30px;
+    font-size: 1.875rem;
     font-weight: bold;
 }
 
@@ -20,7 +20,7 @@
 
 .logo:hover {
     transform: scale(1.1);
-    transition: transform 0.3s ease;
+    transition: transform var(--transition-base);
 }
 
 .dropdownBtn {
@@ -30,27 +30,22 @@
 }
 
 .dropdownIcon {
-    color: #000000;
+    color: var(--color-text);
 }
 
 .dropdownBtn:hover .dropdownIcon {
     transform: scale(1.1);
-    transition: transform 0.3s ease;
-    color: #fff;
+    transition: transform var(--transition-base);
+    color: var(--color-text-white);
 }
-
-
-
-
-
 
 @media (max-width: 768px) {
     .header {
-        padding: 0rem 2rem;
+        padding: 0 var(--spacing-lg);
     }
 
     .heading {
-        font-size: 24px;
+        font-size: 1.5rem;
     }
 
     .logo {
