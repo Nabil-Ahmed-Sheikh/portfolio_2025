@@ -1,11 +1,10 @@
-
 .educationSection {
-  padding: 0 2rem;
-  height: 90vh;
+  padding: var(--section-padding);
+  height: var(--section-height);
   display: flex;
   flex-direction: column;
   justify-content: center;
-  border-bottom: #eaeaea solid 1px;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .educationContainer {
@@ -18,49 +17,47 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-right: 2rem;
+  margin-right: var(--spacing-lg);
 }
 
 .educationGif {
   width: 15rem;
   height: 15rem;
-  margin-left: 2rem;
+  margin-left: var(--spacing-lg);
 }
 
 .educationSection h3 {
-  font-size: 2rem;
-  margin-bottom: 1rem;
-  color: #000;
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-md);
+  color: var(--color-text);
 }
 
 .educationItem {
-  margin-bottom: 1rem;
-  padding: 0.5rem;
+  margin-bottom: var(--spacing-md);
+  padding: var(--spacing-sm);
   display: flex;
 }
 
 .educationItem img {
   width: 90px;
   height: 100%;
-  margin-right: 1rem;
+  margin-right: var(--spacing-md);
 }
 
 .educationItem h4 {
-  color: #000;
+  color: var(--color-text);
 }
 
 .educationItem p {
-  color: #555;
+  color: var(--color-text-muted);
   margin: 0.5rem 0;
 }
-
 
 @media (max-width: 768px) {
   .educationSection {
     height: auto;
-    padding: 1rem 1rem;
+    padding: var(--spacing-md);
   }
-
 
   .educationContainer {
     flex-direction: column;
@@ -68,7 +65,6 @@
   }
 
   .educationGif {
-    margin: 2rem 0;
+    margin: var(--spacing-lg) 0;
   }
-  
 }

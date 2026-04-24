@@ -1,37 +1,27 @@
 'use client'
 import { useState } from 'react'
+import Link from 'next/link'
 import styles from './header.module.css'
-import {SquareChevronDown, SquareChevronUp} from 'lucide-react'
+import { SquareChevronDown, SquareChevronUp } from 'lucide-react'
 import HeaderMenu from '../HeaderMenu/HeaderMenu'
 import Image from 'next/image'
 import logo from '../../../public/initial.svg'
-import { useRouter } from "next/navigation";
-
 
 const Header = () => {
-
   const [isOpen, setIsOpen] = useState(false)
 
-  const toggleMenu = () => {
-    setIsOpen(!isOpen)
-  }
-
-  const router = useRouter();
-
-  const handleHomeClick = () => {
-    router.push("/");
-  };
-
   return (
-    <div className={styles.header} >
-      <Image onClick={handleHomeClick} className={styles.logo} width={40} height={40} src={logo} alt="Logo" />
-      {/* <p className={styles.heading}>NABIL</p> */}
-      <button className={styles.dropdownBtn}>
-        { isOpen ? 
-          (<SquareChevronDown className={styles.dropdownIcon} onClick={toggleMenu}  />) : (<SquareChevronUp className={styles.dropdownIcon} onClick={toggleMenu} />)
+    <div className={styles.header}>
+      <Link href="/">
+        <Image className={styles.logo} width={40} height={40} src={logo} alt="Logo" />
+      </Link>
+      <button className={styles.dropdownBtn} onClick={() => setIsOpen(!isOpen)}>
+        {isOpen
+          ? <SquareChevronDown className={styles.dropdownIcon} />
+          : <SquareChevronUp className={styles.dropdownIcon} />
         }
       </button>
-      <HeaderMenu isOpen={isOpen} />
+      <HeaderMenu isOpen={isOpen} onClose={() => setIsOpen(false)} />
     </div>
   )
 }

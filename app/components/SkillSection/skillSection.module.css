@@ -1,54 +1,52 @@
-
 .skillsSection {
-  padding: 0 2rem;
-  height: 90vh;
+  padding: var(--section-padding);
+  height: var(--section-height);
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
-
 .skillsSection h3 {
-  font-size: 2rem;
-  margin-bottom: 1rem;
-  color: #000;
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-md);
+  color: var(--color-text);
 }
 
 .skillCategories {
   display: flex;
   width: 100%;
   flex-wrap: wrap;
-  gap: 4rem;
+  gap: var(--spacing-xl);
 }
 
-
 .skillItem {
-  padding: 10px 15px;
-  font-size: 1.2rem;
-  color: #000;
+  padding: 0.625rem 1rem;
+  font-size: var(--font-size-md);
+  color: var(--color-text);
   width: 12rem;
   height: 7rem;
   display: flex;
+  transition: transform var(--transition-base);
 }
 
-.skillTitle{
+.skillTitle {
   height: 7rem;
   writing-mode: vertical-rl;
-  font-size: small;
-  background-color: linear-gradient(180deg, rgba(255, 77, 0, 0.8), rgba(255, 77, 0, 0.6));
-  padding: 0 rem 0.5rem 0.5rem 0.5rem;
+  font-size: var(--font-size-sm);
+  background: linear-gradient(180deg, var(--color-primary-dark), rgba(255, 77, 0, 0.6));
+  padding: 0 0.5rem 0.5rem 0.5rem;
 }
 
 .skillItem p {
-  color: rgba(255, 77, 0, 0.8);
-  font-size: small;
+  color: var(--color-primary-dark);
+  font-size: var(--font-size-sm);
   font-weight: 600;
 }
 
 .skillItem:hover {
   transform: scale(1.05);
   display: block;
-  transition: transform 0.3s ease, background-color 0.3s ease, display 1s ease;
+  transition: transform var(--transition-base), background-color var(--transition-base);
   z-index: 1;
 }
 
@@ -60,13 +58,11 @@
 @media (max-width: 768px) {
   .skillsSection {
     height: auto;
-    padding: 1rem 1rem;
+    padding: var(--spacing-md) var(--spacing-md);
   }
-
 
   .skillCategories {
     flex-direction: column;
     align-items: center;
   }
-  
 }

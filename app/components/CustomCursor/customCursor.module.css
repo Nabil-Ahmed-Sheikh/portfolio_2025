@@ -1,41 +1,70 @@
-/* customCursor.module.css */
 .cursor {
   position: fixed;
-  width: 20px;
-  height: 20px;
-  background-color: #353535;
+  pointer-events: none;
+  z-index: 9999;
   border-radius: 50%;
   transform: translate(-50%, -50%);
-  pointer-events: none;
-  transition: transform 0.2s ease-out, width 0.2s ease-out, height 0.2s ease-out, background-color 0.2s ease-out; /* Add more properties to transition */
-  z-index: 9999;
+
+  /* Default: small solid dot */
+  width: 12px;
+  height: 12px;
+  background-color: #353535;
+  border: 2px solid transparent;
+
+  transition:
+    width 0.18s ease,
+    height 0.18s ease,
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    opacity 0.18s ease,
+    transform 0.18s ease;
 }
 
-.cursorHovered {
-  width: 30px; /* Example: make it larger */
-  height: 30px; /* Example: make it larger */
-  background-color: rgb(255, 77, 0, 0.8); /* Example: change color to blue */
+/* Over clickable/interactive elements: orange ring with tinted fill */
+.cursor.interactive {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 77, 0, 0.12);
+  border: 2px solid var(--color-primary);
 }
 
-.cursorTransparent {
-  background-color: rgba(0, 0, 0, 0.2); /* Example: make it semi-transparent */
-  width: 20px; /* Example: change size */
-  height: 20px; /* Example: change size */
-  backdrop-filter: blur(2px); /* Example: add a blur effect */
-
+/* Over text: frosted glass ring */
+.cursor.text {
+  width: 36px;
+  height: 36px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(53, 53, 53, 0.45);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
 }
 
-.cursorClick {
-  transform: translate(-50%, -50%) scale(0.8); /* Example: scale down on click */
-  background-color: #ff4d00; /* Example: change color on click */
+/* Over images: spinning dashed ring */
+.cursor.image {
+  width: 56px;
+  height: 56px;
+  background-color: rgba(255, 77, 0, 0.06);
+  border: 2px dashed var(--color-primary);
+  animation: cursorSpin 2.4s linear infinite;
 }
 
-.cursorHidden {
-  display: none;
+@keyframes cursorSpin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Mousedown: shrink */
+.cursor.clicking {
+  transform: translate(-50%, -50%) scale(0.72);
+  background-color: rgba(255, 77, 0, 0.35);
+  border-color: var(--color-primary);
+}
+
+.cursor.hidden {
+  opacity: 0;
 }
 
 @media (max-width: 768px) {
   .cursor {
-    display: none; /* Hide custom cursor on mobile devices */
+    display: none;
   }
 }

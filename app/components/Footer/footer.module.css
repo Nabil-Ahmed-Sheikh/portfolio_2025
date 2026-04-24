@@ -1,9 +1,9 @@
 .footer {
-    background-color: #1a1a1a;
-    color: #ffffff;
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-white);
     text-align: center;
-    font-size: 12px;
-    height: 5vh;
+    font-size: var(--font-size-xs);
+    height: var(--footer-height);
     display: flex;
     align-items: center;
     justify-content: center;

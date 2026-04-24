@@ -2,30 +2,30 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  height: 90vh;
-  padding: 1rem 2rem;
-  border-bottom: #eaeaea solid 1px;
+  height: var(--section-height);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .aboutHeader {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 1rem;
+  margin-bottom: var(--spacing-md);
 }
 
 .aboutSection button {
-    background-color: #fbfbfb;
-    color: #000;
-    padding: 1rem 2rem;
+    background-color: var(--color-bg-light);
+    color: var(--color-text);
+    padding: var(--spacing-md) var(--spacing-lg);
     border: none;
     cursor: none;
-    font-size: large;
+    font-size: var(--font-size-btn);
     font-weight: 700;
 }
 
 .aboutSection button:hover {
-    background-color: #eaeaea;
+    background-color: var(--color-bg-hover);
 }
 
 .aboutContent {
@@ -35,51 +35,46 @@
 }
 
 .aboutSection h1 {
-  font-size: 2rem;
+  font-size: var(--font-size-xl);
   line-height: 1.2;
-  color: #000;
+  color: var(--color-text);
   font-weight: lighter;
   text-align: justify;
 }
 
-
 .aboutSection h2 {
-  font-size: 2rem;
-  margin-bottom: 1rem;
-  color: #000
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-md);
+  color: var(--color-text);
 }
 
 .profileContainer {
   display: flex;
   flex-direction: row;
   align-items: center;
-  padding: 1rem 0rem;
+  padding: var(--spacing-md) 0;
   justify-content: center;
 }
 
 .profileContainer .profilePicture {
-  margin-right: 2rem;
+  margin-right: var(--spacing-lg);
   max-width: 20rem;
-  height: 12rem; /* Adjust size as needed */
+  height: 12rem;
 }
 
 .profileContainer p {
   font-size: 1.3rem;
   line-height: 2;
   font-weight: 700;
-  color: #000;
-  margin: 4rem;
-  word-spacing: 100%;
+  color: var(--color-text);
+  margin: var(--spacing-xl);
   text-align: justify;
 }
-
-
-
 
 @media (max-width: 768px) {
   .aboutSection {
     height: auto;
-    padding: 1rem 1rem;
+    padding: var(--spacing-md);
   }
 
   .profileContainer {
@@ -88,13 +83,10 @@
   }
 
   .profileContainer .profilePicture {
-    margin: 0 0 2rem 0;
+    margin: 0 0 var(--spacing-lg) 0;
   }
 
   .profileContainer p {
     display: none;
   }
-
-
-  
 }
